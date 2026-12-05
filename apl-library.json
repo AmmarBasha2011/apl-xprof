@@ -1,0 +1,20 @@
+{
+  "name": "xprof",
+  "package": "xprof",
+  "version": "1.0.0",
+  "title": "مكتبة xprof — مكتبة xprof للغة APL للغة APL",
+  "description": "مكتبة xprof للغة APL. كلمات عربية للغة APL تلف حزمة xprof.",
+  "entry": "xprof_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xprof"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xprof"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xprof"
+}
